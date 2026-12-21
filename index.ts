@@ -1,4 +1,4 @@
-/*! Copyright (c) 2026 iunukami and contributors.
+/*! Copyright (c) 2026 iinukami and contributors.
  * SPDX-License-Identifier: AGPL-3.0-only
  */
 /**

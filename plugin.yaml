@@ -1,0 +1,8 @@
+id: whalelife-compat
+name: WhaleLife 插件兼容层
+description: 为 WhalePearl 提供 WhaleLife 旧插件兼容适配：事件名、渠道状态与模型 API 的上下文适配。
+version: 0.1.0
+apiVersion: "1.0.0"
+depends: []
+console:
+  groupChildren: false

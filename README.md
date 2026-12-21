@@ -14,10 +14,10 @@ WhaleLife 与 WhalePearl 的插件 API 大部分相同；本仓库只承载差�
 
 后续可扩展：
 
-- 渠道状态 `ignored` 与旧 `entity_unavailable` 的兼容视图
 - 旧模型 `ctx.models` 的只读兼容视图
 - 旧会话/错误码适配
 
 ## 加载要求
 
 注册上下文适配器需要宿主提供 `registerContextAdapter` 钩子，并以系统/内置插件方式在宿主进程内加载。
+旧插件统一安装到 `plugins/whalelife-plugin/<id>/`，兼容层仅匹配该目录下的插件。

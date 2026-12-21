@@ -12,7 +12,7 @@ type AdapterContext = {
   registerContextAdapter?: (adapter: {
     id: string;
     priority?: number;
-    match?: (info: { id: string; builtin: boolean; isolated: boolean }) => boolean | void;
+    match?: (info: { id: string; builtin: boolean; isolated: boolean; legacy?: boolean }) => boolean | void;
     adapt: (ctx: any, info: any) => any;
   }) => () => void;
   logger?: { warn?: (message: string, extra?: unknown) => void };
@@ -44,6 +44,8 @@ export async function apply(ctx: AdapterContext) {
   ctx.registerContextAdapter({
     id: "whalelife-compat.events",
     priority: 10,
+    // 只适配 plugins/whalelife-plugin/ 目录下的 WhaleLife 旧插件，不影响 WhalePearl 新插件。
+    match: (info) => info.legacy === true,
     adapt(base) {
       return wrapOn(base);
     },

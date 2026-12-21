@@ -4,5 +4,6 @@ description: 为 WhalePearl 提供 WhaleLife 旧插件兼容适配：事件名�
 version: 0.1.0
 apiVersion: "1.0.0"
 depends: []
+hostCapabilities: [context-adapter]
 console:
   groupChildren: false
